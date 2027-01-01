@@ -125,7 +125,7 @@ maven.install(
         "eu.maveniverse.maven.mima:context:2.4.36",
         "eu.maveniverse.maven.mima.extensions:mmr:2.4.36",
         "org.apache.maven.resolver:maven-resolver-api:2.0.11",
-        "org.apache.maven.resolver:maven-resolver-util:2.0.11",
+        "org.apache.maven.resolver:maven-resolver-util:2.0.27",
         "org.apache.maven:maven-model:3.9.11",
         "org.codehaus.plexus:plexus-xml:4.1.0",
         "com.github.ipld:java-cid:1.3.10",
