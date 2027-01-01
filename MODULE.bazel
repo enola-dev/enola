@@ -145,7 +145,7 @@ maven.install(
         "org.commonmark:commonmark-ext-task-list-items:0.30.0",
         "io.modelcontextprotocol.sdk:mcp-core",
         "io.modelcontextprotocol.sdk:mcp-json-jackson2",
-        "org.java-websocket:Java-WebSocket:1.6.0",
+        "org.java-websocket:Java-WebSocket:1.6.1",
     ],
     boms = [
         "io.opentelemetry:opentelemetry-bom:1.49.0",
